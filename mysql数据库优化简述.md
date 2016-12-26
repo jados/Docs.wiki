@@ -164,5 +164,5 @@
 
 
 
-暂时先这些吧，也欢迎大家对我的wiki补足修改。
+暂时先这些吧，也欢迎大家登录[github](https://github.com/jados/Docs/wiki/Docs)为我的文章补足修改。
 
